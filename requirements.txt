@@ -1,0 +1,7 @@
+# Minimal dependencies for running DSoundPro Discord Bot on a VPS / Linux / Termux
+discord.py[voice]==2.7.1
+yt-dlp>=2026.10.26
+httpx==0.28.1
+audioop-lts==0.3.1; python_version >= "3.13"
+# Optional fallback if ffmpeg is not installed in system PATH:
+# imageio-ffmpeg==0.8.1
